@@ -2,8 +2,8 @@
 draft: false
 entry_type: status
 generated: true
-generated_at: '2026-11-15T11:15:33+05:30'
-source_commit: d8aaeca2f6446125cec242839f81287d9ee9e97a
+generated_at: '2026-11-22T11:27:59+05:30'
+source_commit: d51b4386e490a2b8f5c776ca6c18f63635a9faa6
 title: Status Report
 ---
 
@@ -27,8 +27,8 @@ Links declared in one direction but not reciprocated:
 
 Not updated for 30+ days:
 
-- [Direction of my career](/investigations/direction-of-my-career/) — last updated 2026-07-08 (130 days ago)
-- [The north start of my career](/articles/the-north-start-of-my-career/) — last updated 2026-07-08 (130 days ago)
+- [Direction of my career](/investigations/direction-of-my-career/) — last updated 2026-07-08 (137 days ago)
+- [The north start of my career](/articles/the-north-start-of-my-career/) — last updated 2026-07-08 (137 days ago)
 
 ---
 
@@ -40,18 +40,18 @@ Per-item analysis: does the content match its title? What is its tone? What does
 
 #### [Direction of my career](/investigations/direction-of-my-career/)
 
-**Title match:** ✓ Good — The body explicitly states unhappiness with the career's direction, aligning perfectly with the title and description.
+**Title match:** ✓ Good — The body directly addresses the stated topic of the direction of the author's career and their dissatisfaction with it.
 
-**Tone:** reflective, concerned, personal
+**Tone:** reflective, concerned
 
-**Summary:** The author expresses deep dissatisfaction with their current career path. They feel they have veered off course and lost sight of their long-term professional aspirations, their 'north star'.
+**Summary:** The author expresses deep unhappiness with the current trajectory of their career. They feel they have lost their sense of purpose or guiding ambition, indicating a desire to re-evaluate their path.
 
 ### Articles
 
 #### [The north start of my career](/articles/the-north-start-of-my-career/)
 
-**Title match:** ⚠️ Partial — The piece explicitly states the need to find a "north star," aligning with the title's theme of seeking one, but it doesn't describe or identify that north star.
+**Title match:** ❌ Poor — The body merely reiterates the stated need to find a career north star, rather than exploring or beginning to define it.
 
-**Tone:** exploratory, seeking direction
+**Tone:** Direct, problem-identifying
 
-**Summary:** This brief entry declares the author's current struggle with career direction. It explicitly states the need to find a "north star" to guide their professional journey, indicating a desire for clarity and purpose.
+**Summary:** This concise piece identifies the author's current struggle to find direction, explicitly stating a need for a 'north star' to guide their career. It serves as an immediate, albeit brief, response to the question of career trajectory, underscoring a lack of defined purpose.

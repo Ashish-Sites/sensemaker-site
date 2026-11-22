@@ -2,8 +2,8 @@
 draft: false
 entry_type: status
 generated: true
-generated_at: '2026-11-15T11:15:33+05:30'
-source_commit: d8aaeca2f6446125cec242839f81287d9ee9e97a
+generated_at: '2026-11-22T11:27:59+05:30'
+source_commit: d51b4386e490a2b8f5c776ca6c18f63635a9faa6
 title: Drafts and Unpublished Content
 ---
 
