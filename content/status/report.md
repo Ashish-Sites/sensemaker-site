@@ -2,8 +2,8 @@
 draft: false
 entry_type: status
 generated: true
-generated_at: '2026-12-06T12:18:44+05:30'
-source_commit: 37c150edabfae2c483f7fae9df3f158fa579e438
+generated_at: '2026-12-13T18:11:56+05:30'
+source_commit: 2529bf81f76de2eb3dd993139827deaeb68287cc
 title: Status Report
 ---
 
@@ -27,8 +27,8 @@ Links declared in one direction but not reciprocated:
 
 Not updated for 30+ days:
 
-- [Direction of my career](/investigations/direction-of-my-career/) — last updated 2026-07-08 (151 days ago)
-- [The north start of my career](/articles/the-north-start-of-my-career/) — last updated 2026-07-08 (151 days ago)
+- [Direction of my career](/investigations/direction-of-my-career/) — last updated 2026-07-08 (158 days ago)
+- [The north start of my career](/articles/the-north-start-of-my-career/) — last updated 2026-07-08 (158 days ago)
 
 ---
 
@@ -40,18 +40,18 @@ Per-item analysis: does the content match its title? What is its tone? What does
 
 #### [Direction of my career](/investigations/direction-of-my-career/)
 
-**Title match:** ✓ Good — The text directly addresses the author's feelings regarding their career direction as promised.
+**Title match:** ✓ Good — The content directly addresses the author's feelings regarding their current professional trajectory.
 
-**Tone:** Reflective, dissatisfied
+**Tone:** reflective, uncertain
 
-**Summary:** The author expresses a sense of unhappiness with their current professional trajectory. They feel they have lost sight of their long-term career purpose or 'north star'.
+**Summary:** The author expresses dissatisfaction with their current career path. They feel as though they have lost sight of their guiding professional purpose or 'north star'.
 
 ### Articles
 
 #### [The north start of my career](/articles/the-north-start-of-my-career/)
 
-**Title match:** ⚠️ Partial — The body merely restates the intent expressed in the title rather than exploring the actual concept.
+**Title match:** ❌ Poor — The body merely restates the need to find a north star rather than actually exploring or defining one.
 
-**Tone:** reflective, searching, minimalist
+**Tone:** minimalist, preparatory
 
-**Summary:** The author is expressing a need to identify a guiding principle for their professional life. This entry serves as a brief reflection on current career uncertainty.
+**Summary:** The text identifies a lack of career direction and expresses a desire to find a guiding purpose. It serves as a placeholder for future reflection in response to a specific question.
